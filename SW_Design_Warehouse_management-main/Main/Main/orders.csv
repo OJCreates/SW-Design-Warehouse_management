@@ -1,0 +1,4 @@
+OrderNumber,Status,AssignedEmployee,Items
+1,Completed,E-001,W-MOUSE_001:25;
+2,Pending,E-001,M-PAD_001:15;
+3,Completed,E-001,
